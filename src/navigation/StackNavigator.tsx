@@ -15,6 +15,11 @@ import EditBankDetailsScreen from "../screens/EditBankDetailsScreen";
 import MyWalletScreen from "../screens/MyWalletScreen";
 import HelpAndSupportScreen from "../screens/HelpAndSupportScreen";
 import FAQScreen from "../screens/FAQScreen";
+import KycDetailsScreen from "../screens/KycDetailsScreen";
+import ProductPreview from "../screens/ProductPreview";
+import LocationAccess from "../screens/LocationAccess";
+import LocationManually from "../screens/LocationManually";
+
 
 export type RootStackParamList = {
   Splash: undefined;
@@ -35,6 +40,10 @@ export type RootStackParamList = {
   };
   BankDetailsScreen: undefined;
   EditBankDetailsScreen: undefined;
+   KycDetailsScreen: undefined;
+   ProductPreview: undefined; 
+   LocationAccess: undefined; 
+   LocationManually: undefined; 
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -53,6 +62,10 @@ const StackNavigator = () => {
       <Stack.Screen name="MyWalletScreen" component={MyWalletScreen} />
       <Stack.Screen name="HelpAndSupportScreen" component={HelpAndSupportScreen} />
       <Stack.Screen name="FAQScreen" component={FAQScreen} />
+        <Stack.Screen name="KycDetailsScreen" component={KycDetailsScreen} />
+        <Stack.Screen name="ProductPreview" component={ProductPreview} />
+        <Stack.Screen name="LocationAccess" component={LocationAccess} />
+        <Stack.Screen name="LocationManually" component={LocationManually} />
       <Stack.Screen
         name="EditBankDetailsScreen"
         component={EditBankDetailsScreen}

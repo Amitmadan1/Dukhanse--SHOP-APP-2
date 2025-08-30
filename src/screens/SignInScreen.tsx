@@ -50,6 +50,7 @@ const SignInScreen = () => {
 
         <View style={styles.footer}>
           <Text style={styles.footerText}>Don't have an account? </Text>
+          {/* <TouchableOpacity onPress={() => navigation.navigate('SignUp')}> */}
           <TouchableOpacity onPress={() => navigation.navigate('SignUp')}>
             <Text style={styles.signupText}>Sign Up</Text>
           </TouchableOpacity>
