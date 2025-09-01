@@ -81,6 +81,7 @@ android {
 
     namespace "com.dukanse_shop"
     defaultConfig {
+         missingDimensionStrategy 'react-native-camera', 'general'
         applicationId "com.dukanse_shop"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
